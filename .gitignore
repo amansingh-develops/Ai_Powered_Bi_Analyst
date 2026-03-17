@@ -1,0 +1,62 @@
+# dependencies
+/node_modules
+**/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+**/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env files
+.env*.local
+backend/.env
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# uploads / datasets (keep out of git)
+backend/uploads/
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+
+# local analysis artifacts
+backend/_csv_analysis.json
+
+# templates that are separate repos
+gsd-template/
+
+# cursor / local tooling
+.agent/
+.gemini/
+.gsd/
